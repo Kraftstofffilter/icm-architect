@@ -51,12 +51,12 @@ Rules: inputs are exact backticked paths, split working vs reference. The proces
 
 ## Naming
 
-- The entry file is `AGENTS.md`. A tool that reads another name gets a one-line pointer, never a second copy (syntax as of October 2026): `CLAUDE.md` holds `@AGENTS.md` for Claude Code; `GEMINI.md` holds `@./AGENTS.md` for Gemini CLI; anything else gets a file that says "Read AGENTS.md first."
+- The entry file is `AGENTS.md`. In this Workspace no other entry file name is created, not even a pointer: never a `CLAUDE.md` or `GEMINI.md` ([workspace.md](workspace.md)).
 - Stage folders: `NN_kebab-name` (`01_research`). Ordinal-only prefixes (`00-tracker.md`) for ordered files inside a folder.
-- Underscore folders are about the workspace, not of the work, and sort to the top: `_shared/` (the factory), `_templates/`, `_tools/` (scripts), `_meta/` (schema and rules), `_archive/`.
+- Upstream uses underscore folders (`_shared/`, `_templates/`, `_tools/`, `_meta/`, `_archive/`). This Workspace does not: use the names in [workspace.md](workspace.md), House names.
 - Records and nodes: kebab-case slugs for machine-facing files, or Title Case where a person browses daily (an Obsidian vault). Pick one per workspace and write the choice into the schema; drift between schema and files is the most common decay.
 - Typed content files may prefix their type: `data-customer-list.md`.
-- Templates are blank, named for what they produce, and live together: `_templates/pilot-brief.md`.
+- Templates are blank, named for what they produce, and live together: `templates/pilot-brief.md`.
 
 ## Library rules
 

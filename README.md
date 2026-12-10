@@ -1,4 +1,15 @@
-# icm-architect
+# icm-architect (Workspace fork)
+
+This fork adapts [RinDig/icm-architect](https://github.com/RinDig/icm-architect) to one owner's `Workspace/`: an `AGENTS.md` index with `AGENTS Instructions/AGENTS - <Topic>.md` rule files, `raw_input/` and `raw_output/` folders, project `tools/` folders and an Obsidian vault. The changes:
+
+- `references/workspace.md`: maps each ICM part to the Workspace's own names, the contract shape, placement, restructure limits and extra walk-test checks. It overrides the rest of the skill.
+- `assets/templates/agents-topic.md`: a contract written as an `AGENTS - <Topic>.md` file.
+- `SKILL.md` and `references/core.md`: no `CLAUDE.md` pointers, no underscore folders, no archiving or removal the owner did not name.
+
+Everything else is upstream. To take upstream changes, run `git fetch upstream` and `git merge upstream/main` on the `workspace` branch.
+
+---
+
 
 An agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.
 

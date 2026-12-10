@@ -1,6 +1,6 @@
 # The forms
 
-Each form is a recipe over the three primitives in SKILL.md: sequence, shelf, catalog. What changes is the repeating unit and what the structure optimizes for. All of them are drawn from production workspaces, not theory. The table that picks one lives in SKILL.md (Build mode, step 2).
+Each form is a recipe over the three primitives in SKILL.md: sequence, shelf, catalog. The skeletons below use upstream folder names (`_shared/`, `_tools/`, `CONTEXT.md`); in this Workspace, translate each one with the House names table in [workspace.md](workspace.md). What changes is the repeating unit and what the structure optimizes for. All of them are drawn from production workspaces, not theory. The table that picks one lives in SKILL.md (Build mode, step 2).
 
 Contents: 1 Pipeline · 2 Record library · 3 Knowledge bundle · 4 Context map · 5 System map
 
